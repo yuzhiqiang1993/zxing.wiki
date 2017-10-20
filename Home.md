@@ -1,1 +1,2 @@
-Welcome to the zxing wiki!
+# 使用方法：
+

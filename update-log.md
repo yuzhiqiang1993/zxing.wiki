@@ -4,13 +4,13 @@
 2018-03-06
 
 发布2.1.1版本
+1. 修复android5.0版本已下vector存在的兼容性问题  [fixed #13](https://github.com/yuzhiqiang1993/zxing/issues/13)
+2. 修复部分资源文件警告的bug
 
-1.修复android5.0版本已下vector存在的兼容性问题
-2.修复部分资源文件警告的bug
 
 
 ***
-2017-08-10
+2017-02-10
 
 发布2.1.0版本
 

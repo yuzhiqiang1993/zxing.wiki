@@ -1,4 +1,10 @@
 # 更新日志：
+***
+2018-03-23
+
+发布2.1.5版本
+
+修复报 透明颜色值导致的崩溃问题（A TaskDescription's primary color should be opaque） [fixed #14](https://github.com/yuzhiqiang1993/zxing/issues/14)
 
 ***
 2018-03-07

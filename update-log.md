@@ -1,4 +1,12 @@
 # 更新日志：
+
+
+***
+2018-04-04
+发布2.1.6版本
+
+修复没有把logoBitmap在用完后置为null，导致生成带有logo的二维码后，再生成不带logo的二维码会出现logo得bug [fied #16](https://github.com/yuzhiqiang1993/zxing/issues/16)
+
 ***
 2018-03-23
 
